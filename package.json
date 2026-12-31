@@ -4,6 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "eval:lessons": "node eval/report.mjs",
+    "test:lessons": "node --test eval/lessons.test.mjs",
     "dev": "tsx server.ts",
     "build": "vite build",
     "preview": "vite preview",
