@@ -18,3 +18,10 @@ View your app in AI Studio: https://ai.studio/apps/a4de333f-206e-41b8-9f59-88fcd
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Offline lesson evaluation
+
+Compare cost, acceptance and latency on a matched workload using the
+[lesson evaluation guide](eval/README.md). Run `npm run test:lessons` with
+Node 20+ and no API key or dependencies. The tests use synthetic counters.
+No model comparison or research results are included.
